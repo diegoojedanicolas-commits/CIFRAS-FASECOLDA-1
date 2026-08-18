@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sismo del 10 de agosto: así responde el sector asegurador</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Inter',sans-serif;background:#f0f0f0;min-height:100vh;padding:16px}
+.card{background:#fff;border-radius:14px;max-width:640px;margin:0 auto;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.header{background:#c8102e;padding:20px 24px 18px}
+.header h1{color:#fff;font-size:17px;font-weight:700;line-height:1.3;margin-bottom:3px}
+.header p{color:rgba(255,255,255,.75);font-size:12px;line-height:1.4}
+.body{padding:20px 24px 24px}
+
+.viewtabs{display:flex;background:#111;border-radius:10px;padding:4px;margin-bottom:18px;gap:4px;flex-wrap:wrap}
+.vtab{flex:1;min-width:120px;border:none;background:transparent;padding:11px 6px;font-size:11.5px;font-weight:700;font-family:'Inter',sans-serif;color:#999;border-radius:7px;cursor:pointer;transition:.15s;white-space:nowrap}
+.vtab.active{background:#c8102e;color:#fff}
+
+.section{display:none}
+.section.active{display:block}
+
+.stat-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.stat-grid.g3{grid-template-columns:1fr 1fr 1fr}
+.stat{background:#fafafa;border:1px solid #ececec;border-radius:10px;padding:14px}
+.stat .slabel{font-size:10.5px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:#999;margin-bottom:5px;line-height:1.3}
+.stat .sval{font-size:23px;font-weight:700;color:#c8102e;line-height:1.1}
+.stat .ssub{font-size:11px;color:#999;margin-top:4px;line-height:1.3}
+
+.split{display:flex;height:34px;border-radius:8px;overflow:hidden;margin-bottom:8px}
+.split .seg1{background:#c8102e}
+.split .seg2{background:#f0b8c2}
+.split-legend{display:flex;justify-content:space-between;font-size:11.5px;color:#555;margin-bottom:18px}
+.split-legend span b{color:#111}
+
+.sectitle{font-size:12.5px;font-weight:700;color:#111;margin:18px 0 10px;padding-top:14px;border-top:1px solid #f0f0f0}
+.sectitle:first-child{margin-top:0;padding-top:0;border-top:none}
+
+.metric-tabs{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:6px;margin-bottom:14px}
+.mtab{border:2px solid #e8e8e8;background:#fafafa;border-radius:8px;padding:9px 4px;cursor:pointer;text-align:center;transition:.15s;font-size:10.5px;font-weight:700;color:#888}
+.mtab.active{background:#c8102e;border-color:#c8102e;color:#fff}
+
+.tablewrap{border:1px solid #ececec;border-radius:8px;overflow:hidden}
+.row{display:grid;grid-template-columns:1fr 130px;align-items:center;border-bottom:1px solid #f2f2f2;font-size:13px;transition:background .1s}
+.row:last-child{border-bottom:none}
+.row:hover{background:#fafafa}
+.cell-desc{padding:11px 12px;color:#222;font-weight:500}
+.cell-val{padding:11px 12px 11px 0}
+.valwrap{display:flex;flex-direction:column;align-items:flex-end;gap:5px}
+.valnum{font-size:14px;font-weight:700;color:#111;font-variant-numeric:tabular-nums}
+.valsub{font-size:10.5px;color:#999}
+.barbg{width:100%;height:6px;background:#f0f0f0;border-radius:3px;overflow:hidden}
+.barfill{height:100%;background:#c8102e;border-radius:3px}
+
+.info-ref{font-size:11px;color:#bbb;line-height:1.6;padding-top:14px;margin-top:14px;border-top:1px solid #f0f0f0}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="header">
+    <h1>Sismo del 10 de agosto: así responde el sector asegurador</h1>
+    <p>Fasecolda · Comunicado de prensa · Reporte No. 1 · 18 de agosto de 2026</p>
+  </div>
+  <div class="body">
+
+    <div class="viewtabs">
+      <button class="vtab active" data-view="reclamaciones" onclick="setView('reclamaciones')">Reclamaciones</button>
+      <button class="vtab" data-view="aseguramiento" onclick="setView('aseguramiento')">Aseguramiento nacional</button>
+      <button class="vtab" data-view="ciudades" onclick="setView('ciudades')">Ciudades afectadas</button>
+      <button class="vtab" data-view="departamentos" onclick="setView('departamentos')">Departamentos</button>
+    </div>
+
+    <!-- RECLAMACIONES -->
+    <div class="section active" id="sec-reclamaciones">
+      <div class="stat-grid">
+        <div class="stat">
+          <div class="slabel">Reclamaciones reportadas</div>
+          <div class="sval">10.465</div>
+          <div class="ssub">En todo el país, a 4 días del sismo</div>
+        </div>
+        <div class="stat">
+          <div class="slabel">Valor estimado</div>
+          <div class="sval">$281.000 M</div>
+          <div class="ssub">De las primeras reclamaciones</div>
+        </div>
+      </div>
+
+      <div class="sectitle">Reclamaciones por tipo de cobertura</div>
+      <div class="split">
+        <div class="seg1" style="width:89%"></div>
+        <div class="seg2" style="width:11%"></div>
+      </div>
+      <div class="split-legend">
+        <span><b>9.310</b> daños a inmuebles (89 %)</span>
+        <span><b>1.155</b> otras coberturas (11 %)</span>
+      </div>
+      <div class="info-ref">
+        Otras coberturas incluyen automóviles, riesgos laborales, salud y vida.
+      </div>
+    </div>
+
+    <!-- ASEGURAMIENTO NACIONAL -->
+    <div class="section" id="sec-aseguramiento">
+      <div class="sectitle">Seguro de terremoto en el país (corte marzo 2026)</div>
+      <div class="stat-grid">
+        <div class="stat">
+          <div class="slabel">Inmuebles asegurados</div>
+          <div class="sval">2,68 M</div>
+          <div class="ssub">2.681.964 inmuebles contra terremoto</div>
+        </div>
+        <div class="stat">
+          <div class="slabel">Valor asegurado total</div>
+          <div class="sval">$2.582 B</div>
+          <div class="ssub">Billones de pesos</div>
+        </div>
+      </div>
+
+      <div class="sectitle">Solo viviendas</div>
+      <div class="stat-grid">
+        <div class="stat">
+          <div class="slabel">Viviendas aseguradas</div>
+          <div class="sval">1,65 M</div>
+          <div class="ssub">$361 billones en valor asegurado</div>
+        </div>
+        <div class="stat">
+          <div class="slabel">Cobertura nacional</div>
+          <div class="sval">9,3 %</div>
+          <div class="ssub">De las viviendas del país tiene seguro de hogar</div>
+        </div>
+      </div>
+
+      <div class="sectitle">Zona afectada por el sismo</div>
+      <div class="stat-grid">
+        <div class="stat">
+          <div class="slabel">Inmuebles asegurados</div>
+          <div class="sval">485.415</div>
+          <div class="ssub">Valle del Cauca, Chocó, Risaralda, Caldas y Quindío</div>
+        </div>
+        <div class="stat">
+          <div class="slabel">Valor asegurado</div>
+          <div class="sval">+$426 B</div>
+          <div class="ssub">Billones de pesos, en la zona afectada</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CIUDADES -->
+    <div class="section" id="sec-ciudades">
+      <div class="metric-tabs">
+        <div class="mtab active" data-metric="hogares" onclick="setCityMetric('hogares')">Hogares</div>
+        <div class="mtab" data-metric="coprop" onclick="setCityMetric('coprop')">Copropiedades</div>
+        <div class="mtab" data-metric="privados" onclick="setCityMetric('privados')">Riesgos privados</div>
+        <div class="mtab" data-metric="publicos" onclick="setCityMetric('publicos')">Inmuebles públicos</div>
+      </div>
+      <div class="tablewrap" id="cityTable"></div>
+      <div class="info-ref">
+        Riesgos asegurados contra terremoto por ciudad. El valor asegurado se muestra debajo de cada cifra, en billones de pesos.
+      </div>
+    </div>
+
+    <!-- DEPARTAMENTOS -->
+    <div class="section" id="sec-departamentos">
+      <div class="sectitle">% de viviendas aseguradas en la zona del sismo</div>
+      <div class="tablewrap" id="deptTable"></div>
+      <div class="info-ref">
+        Porcentaje de aseguramiento de vivienda y número de riesgos asegurados por departamento. Chocó registra menos del 1 % de aseguramiento.
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+var cityData=[
+  {name:"Cali",hogares:{n:99179,v:"21"},coprop:{n:3448,v:"35"},privados:{n:13419,v:"10"},publicos:{n:50998,v:"85"}},
+  {name:"Pereira",hogares:{n:30202,v:"8"},coprop:{n:1224,v:"14"},privados:{n:2106,v:"3,5"},publicos:{n:15369,v:"24"}},
+  {name:"Manizales",hogares:{n:20835,v:"4,7"},coprop:{n:1268,v:"11"},privados:{n:1964,v:"3,7"},publicos:{n:9371,v:"17"}},
+  {name:"Armenia",hogares:{n:30297,v:"7"},coprop:{n:963,v:"6"},privados:{n:997,v:"1,7"},publicos:{n:10144,v:"8"}}
+];
+var cityMetricLabel={hogares:"hogares asegurados",coprop:"copropiedades",privados:"riesgos privados",publicos:"inmuebles públicos"};
+var currentCityMetric='hogares';
+
+var deptData=[
+  {name:"Quindío",n:38471,pct:18},
+  {name:"Risaralda",n:48395,pct:13},
+  {name:"Valle del Cauca",n:192576,pct:12},
+  {name:"Caldas",n:29319,pct:8},
+  {name:"Chocó",n:1214,pct:0.9}
+];
+
+function fmtInt(n){return n.toLocaleString('es-CO');}
+
+function setView(v){
+  document.querySelectorAll('.vtab').forEach(function(el){
+    el.classList.toggle('active',el.getAttribute('data-view')===v);
+  });
+  document.querySelectorAll('.section').forEach(function(el){
+    el.classList.toggle('active',el.id==='sec-'+v);
+  });
+}
+
+function setCityMetric(m){
+  currentCityMetric=m;
+  document.querySelectorAll('#sec-ciudades .mtab').forEach(function(el){
+    el.classList.toggle('active',el.getAttribute('data-metric')===m);
+  });
+  renderCities();
+}
+
+function renderCities(){
+  var sorted=cityData.slice().sort(function(a,b){return b[currentCityMetric].n-a[currentCityMetric].n;});
+  var maxN=Math.max.apply(null,cityData.map(function(d){return d[currentCityMetric].n;}));
+  var wrap=document.getElementById('cityTable');
+  wrap.innerHTML='';
+  sorted.forEach(function(d){
+    var m=d[currentCityMetric];
+    var widthPct=(m.n/maxN*100).toFixed(1);
+    var div=document.createElement('div');
+    div.className='row';
+    div.innerHTML=
+      '<div class="cell-desc">'+d.name+'</div>'+
+      '<div class="cell-val"><div class="valwrap">'+
+        '<div class="valnum">'+fmtInt(m.n)+'</div>'+
+        '<div class="valsub">$'+m.v+' billones</div>'+
+        '<div class="barbg"><div class="barfill" style="width:'+widthPct+'%"></div></div>'+
+      '</div></div>';
+    wrap.appendChild(div);
+  });
+}
+
+function renderDepts(){
+  var sorted=deptData.slice().sort(function(a,b){return b.pct-a.pct;});
+  var maxPct=Math.max.apply(null,deptData.map(function(d){return d.pct;}));
+  var wrap=document.getElementById('deptTable');
+  wrap.innerHTML='';
+  sorted.forEach(function(d){
+    var widthPct=(d.pct/maxPct*100).toFixed(1);
+    var pctLabel=d.pct<1?'<1 %':d.pct.toLocaleString('es-CO')+' %';
+    var div=document.createElement('div');
+    div.className='row';
+    div.innerHTML=
+      '<div class="cell-desc">'+d.name+'</div>'+
+      '<div class="cell-val"><div class="valwrap">'+
+        '<div class="valnum">'+pctLabel+'</div>'+
+        '<div class="valsub">'+fmtInt(d.n)+' riesgos asegurados</div>'+
+        '<div class="barbg"><div class="barfill" style="width:'+widthPct+'%"></div></div>'+
+      '</div></div>';
+    wrap.appendChild(div);
+  });
+}
+
+renderCities();
+renderDepts();
+</script>
+</body>
+</html>
